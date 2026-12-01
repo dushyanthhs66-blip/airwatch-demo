@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: airwatch-demo
+    runtime: node
+    plan: free
+    buildCommand: echo "No build step required"
+    startCommand: node server.js
+    healthCheckPath: /api/health
+
